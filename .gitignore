@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Robot Framework test results
+output.xml
+log.html
+report.html
+
+# Environment variables
+.env
+.env.*
