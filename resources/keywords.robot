@@ -27,3 +27,5 @@ Successful with Login Validate
     Input Text      id=username    ${VALID_USER}
     Input Text      id=password    ${INVALID_PASS}
     Click Element   id=log-in
+Calculate
+    [Arguments]    ${type}    ${amount}    ${rate}
